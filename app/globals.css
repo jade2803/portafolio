@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+}
+
+.gradient-text{
+  background:linear-gradient(
+    to right,
+    #8b5cf6,
+    #c084fc
+  );
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.glass{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,.1);
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#09090f;
+  color:white;
+  overflow-x:hidden;
+}
+
+.gradient-text{
+  background: linear-gradient(
+    90deg,
+    #c084fc,
+    #8b5cf6,
+    #6366f1
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.glass{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,.1);
+}
+
+.neon{
+  box-shadow:
+  0 0 10px #8b5cf6,
+  0 0 25px #8b5cf6,
+  0 0 50px #8b5cf6;
+}
+
+.section{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+}
+
+*{
+  cursor: url("https://cur.cursors-4u.net/cursors/cur-9/cur817.cur"), auto;
+}
+
+body{
+  background:#080312;
+  color:white;
+  overflow-x:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:
+  radial-gradient(white 1px, transparent 1px);
+  background-size:50px 50px;
+  opacity:.15;
+  pointer-events:none;
+}
+
+body {
+  background: #05010d;
+  overflow-x: hidden;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#c084fc 1px, transparent 1px),
+    radial-gradient(#60a5fa 1px, transparent 1px);
+
+  background-size:
+    80px 80px,
+    120px 120px,
+    180px 180px;
+
+  opacity: 0.6;
+
+  z-index: -10;
+}
+
+.nebula {
+  position: fixed;
+  inset: 0;
+  z-index: -9;
+
+  background:
+    radial-gradient(circle at 20% 20%, rgba(168,85,247,.3), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(59,130,246,.25), transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(236,72,153,.15), transparent 40%);
+}
+
+.shooting-star {
+  position: fixed;
+
+  width: 200px;
+  height: 2px;
+
+  background:
+  linear-gradient(
+    90deg,
+    white,
+    transparent
+  );
+
+  z-index: -5;
+
+  animation:
+    shooting 8s linear infinite;
+}
+
+.star1 {
+  top: 10%;
+  left: -200px;
+}
+
+.star2 {
+  top: 40%;
+  left: -300px;
+  animation-delay: 3s;
+}
+
+.star3 {
+  top: 70%;
+  left: -400px;
+  animation-delay: 6s;
+}
+
+@keyframes shooting {
+
+  from {
+    transform:
+      translateX(0)
+      translateY(0)
+      rotate(25deg);
+  }
+
+  to {
+    transform:
+      translateX(2500px)
+      translateY(1000px)
+      rotate(25deg);
+  }
+}
